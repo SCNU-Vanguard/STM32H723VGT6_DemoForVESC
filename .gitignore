@@ -1,0 +1,69 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.d
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.elf
+*.bin
+*.lst
+*.rd
+*.map
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.user
+*.jdebug.user
+*.jdebug
+
+# Text editor configuration
+.cache/
+.idea/
+.vscode/
+.settings/
+.history/
+*.sublime-workspace
+
+# Patch cache
+*.orig
+
+# Build directory
+build/
+compile_commands.json
+.ccls-cache
+.vagrant
+
+# cubeMX files
+.mxproject
+.project
+/cmake-build-debug
+
+
+
+#Out put files
+*.bin
+*.hex
+*.axf
+*.elf
+
+
+# Other files
+*/DebugConfig/*
+*/RTE/*
+
+*uvoptx
+*.log
+*uvguix*
+
+Jlink*
